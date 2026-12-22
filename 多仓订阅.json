@@ -1,0 +1,364 @@
+{
+  "urls": [
+    {
+      "name": "肥猫",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/feimao.json"
+    },
+    {
+      "name": "王二小",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/wangerxiao.json"
+    },
+    {
+      "name": "老刘备",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/laoliubei.json"
+    },
+    {
+      "name": "小马",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/xiaoma.json"
+    },
+    {
+      "name": "饭太硬",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/fantaiying.json"
+    },
+    {
+      "name": "小盒子",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/xiaohezi.json"
+    },
+    {
+      "name": "刺桐娱乐",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/citong.json"
+    },
+    {
+      "name": "高天流云",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/gao_js.json"
+    },
+    {
+      "name": "拾光多仓",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/shiguang.json"
+    },
+    {
+      "name": "挺好多仓",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/tinghao.json"
+    },
+    {
+      "name": "小盒子多仓",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/xh2_t3.json"
+    },
+    {
+      "name": "ttkx",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/ttkx.json"
+    },
+    {
+      "name": "小鱼",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/fish.json"
+    },
+    {
+      "name": "jigedos",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/jigedos.json"
+    },
+    {
+      "name": "俊佬",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/jundie_yosakoi.json"
+    },
+    {
+      "name": "极简单仓",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/tvbox443.json"
+    },
+    {
+      "name": "mdxgh",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/mdxgh.json"
+    },
+    {
+      "name": "何诚茶锈",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/hccx.json"
+    },
+    {
+      "name": "noimank",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/noimank.json"
+    },
+    {
+      "name": "📺直播-自建-央视",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_cctv.txt"
+    },
+    {
+      "name": "📺直播-自建-卫视",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_satellite.txt"
+    },
+    {
+      "name": "📺直播-自建-4K8K",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_4k8k.txt"
+    },
+    {
+      "name": "📺直播-自建-国际频道",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_international.txt"
+    },
+    {
+      "name": "📺直播-自建-地方",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_local.txt"
+    },
+    {
+      "name": "📺直播-自建-咪咕",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_migu.txt"
+    },
+    {
+      "name": "📺直播-自建-影视轮播",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_movie.txt"
+    },
+    {
+      "name": "📺直播-自建-游戏赛事",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_game.txt"
+    },
+    {
+      "name": "📺直播-自建-春晚轮播",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_gala.txt"
+    },
+    {
+      "name": "📺直播-自建-其他",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_other.txt"
+    },
+    {
+      "name": "📺直播-流畅优选·测速",
+      "url": "./lib/live-fast.m3u"
+    },
+    {
+      "name": "📺直播-全部频道·聚合",
+      "url": "./lib/live-all.m3u"
+    },
+    {
+      "name": "📺直播-Kimentanm",
+      "url": "./lib/iptv.m3u"
+    },
+    {
+      "name": "📺直播-develop202",
+      "url": "./lib/interface.txt"
+    },
+    {
+      "name": "📺直播-高清综合·vbskycn",
+      "url": "./lib/live-vbskycn.m3u"
+    },
+    {
+      "name": "📺直播-iptv-org·中国/港澳台",
+      "url": "./lib/live-iptvorg.m3u"
+    },
+    {
+      "name": "📺直播-央视卫视HD·bestfan",
+      "url": "./lib/live-bestfan.m3u"
+    },
+    {
+      "name": "📺直播-全网聚合·高清",
+      "url": "./lib/live-kaige.m3u"
+    },
+    {
+      "name": "📺直播-港澳台·精选",
+      "url": "./lib/live-hmt.m3u"
+    },
+    {
+      "name": "📺直播-4K超清精选",
+      "url": "./lib/live-4k.m3u"
+    },
+    {
+      "name": "📺直播-Gather「果」",
+      "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
+    },
+    {
+      "name": "📺直播-综合直播",
+      "url": "http://193.123.86.190:14888/TV/iptv.php"
+    },
+    {
+      "name": "📺直播-肥猫",
+      "url": "http://我不是.肥猫.live/TV/tvzb.txt"
+    },
+    {
+      "name": "📺直播-SAO0",
+      "url": "./libs/tv/tvlive.txt"
+    },
+    {
+      "name": "📺直播-IPV6",
+      "url": "./lib/tv/ipv6.m3u"
+    },
+    {
+      "name": "📺直播-咪咕",
+      "url": "https://develop202.github.io/migu_video/interface.txt"
+    },
+    {
+      "name": "📺直播-手动不知何时更新",
+      "url": "https://szyyds.cn/tv/live/x.txt"
+    },
+    {
+      "name": "📺直播-有效期27年7月",
+      "url": "http://m.szyyds.cn/api.php?token=8664f352657e8b13585bcf0f84fc3512"
+    },
+    {
+      "name": "📺直播-自动更新",
+      "url": "https://z.szyyds.cn/iptv"
+    },
+    {
+      "name": "📺直播-音乐所",
+      "url": "https://szyyds.cn/tv/live/yy.txt"
+    },
+    {
+      "name": "📺直播-一起看",
+      "url": "yqk"
+    },
+    {
+      "name": "📺直播-肥羊虎牙一起看",
+      "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/huyayqk.m3u"
+    },
+    {
+      "name": "📺直播-肥羊B站直播",
+      "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/bililive.m3u"
+    },
+    {
+      "name": "📺直播-肥羊斗鱼一起看",
+      "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/douyuyqk.m3u"
+    },
+    {
+      "name": "📺直播-肥羊YY轮播",
+      "url": "http://127.0.0.1:9978/proxy?do=live&url=https://x.szyyds.cn/yylunbo.m3u"
+    },
+    {
+      "name": "📺直播-Supprise",
+      "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt"
+    },
+    {
+      "name": "📺直播-虎牙一起看",
+      "url": "https://sub.ottiptv.cc/huyayqk.m3u"
+    },
+    {
+      "name": "📺直播-斗鱼一起看",
+      "url": "https://sub.ottiptv.cc/douyuyqk.m3u"
+    },
+    {
+      "name": "📺直播-YY轮播",
+      "url": "https://sub.ottiptv.cc/yylunbo.m3u"
+    },
+    {
+      "name": "📺直播-live",
+      "url": "http://xhztv.top/xhz/live.txt"
+    },
+    {
+      "name": "📺直播-初秋语",
+      "url": "./list.txt"
+    },
+    {
+      "name": "📺直播-Ray",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt"
+    },
+    {
+      "name": "📺直播-①live(EXO)",
+      "url": "./lib/kx25.txt"
+    },
+    {
+      "name": "📺直播-②Live(IJK)",
+      "url": "./lib/kx25.txt"
+    },
+    {
+      "name": "📺直播-③猫TV线路(EXO)",
+      "url": "http://rihou.cc:567/gggg.nzk"
+    },
+    {
+      "name": "📺直播-④猫TV线路(IJK)",
+      "url": "http://rihou.cc:567/gggg.nzk"
+    },
+    {
+      "name": "📺直播-Gather.电视直播",
+      "url": "https://tv.iill.top/m3u/Gather"
+    },
+    {
+      "name": "📺直播-Gather.网络直播",
+      "url": "https://tv.iill.top/m3u/Live"
+    },
+    {
+      "name": "📺直播-IPTV研究所",
+      "url": "./lib/Live.m3u"
+    },
+    {
+      "name": "📺直播-iill",
+      "url": "https://tv.iill.top/m3u/Gather"
+    },
+    {
+      "name": "📺直播-4GTV（需要魔法）",
+      "url": "./lib/4GTV.m3u"
+    },
+    {
+      "name": "📺直播-抖音、斗鱼、B站、YY、Afreeca、Youtube",
+      "url": "https://tv.iill.top/m3u/Live"
+    },
+    {
+      "name": "📺直播-广东银河频道",
+      "url": "./lib/iptv.txt"
+    },
+    {
+      "name": "📺直播-⑪V6明线路",
+      "url": "./lib/ipv6.m3u"
+    },
+    {
+      "name": "📺直播-②⑥范明线路",
+      "url": "./lib/ipv6311.m3u"
+    },
+    {
+      "name": "📺直播-③②备用虎牙",
+      "url": "./lib/huya.m3u"
+    },
+    {
+      "name": "📺直播-③③备用斗鱼",
+      "url": "./lib/douyu.m3u"
+    },
+    {
+      "name": "📺直播-③④16万MV",
+      "url": "./lib/MTV.txt"
+    },
+    {
+      "name": "📺直播-superiptv",
+      "url": "http://127.0.0.1:5266/iptv.m3u"
+    },
+    {
+      "name": "📺直播-tvlive",
+      "url": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/libs/three"
+    },
+    {
+      "name": "📺直播-南风直播源",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt"
+    },
+    {
+      "name": "📺直播-自建-央视",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_cctv.txt"
+    },
+    {
+      "name": "📺直播-自建-卫视",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_satellite.txt"
+    },
+    {
+      "name": "📺直播-自建-4K8K",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_4k8k.txt"
+    },
+    {
+      "name": "📺直播-自建-国际频道",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_international.txt"
+    },
+    {
+      "name": "📺直播-自建-地方",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_local.txt"
+    },
+    {
+      "name": "📺直播-自建-咪咕",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_migu.txt"
+    },
+    {
+      "name": "📺直播-自建-影视轮播",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_movie.txt"
+    },
+    {
+      "name": "📺直播-自建-游戏赛事",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_game.txt"
+    },
+    {
+      "name": "📺直播-自建-春晚轮播",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_gala.txt"
+    },
+    {
+      "name": "📺直播-自建-其他",
+      "url": "https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_other.txt"
+    }
+  ]
+}
